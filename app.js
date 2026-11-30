@@ -34,8 +34,8 @@ import {
 } from "./catalogo-base.js?v=1.2.4";
 const $ = (s) => document.querySelector(s),
   telas = document.querySelectorAll(".tela"),
-  VERSAO_APP = "V2.3.4",
-  PIX = "00020126580014BR.GOV.BCB.PIX0136c9cb7e85-240b-46e5-b500-3278442092475204000053039865802BR5912Clube 14 Bis6011Mirassol SP62160512Bebidas14Bis63045F94",
+  VERSAO_APP = "V2.3.5",
+  PIX = "336de360-6e3d-4347-9762-a3f397a084be",
   fmt = (c) =>
     new Intl.NumberFormat("pt-BR", {
       style: "currency",
