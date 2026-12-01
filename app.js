@@ -34,8 +34,8 @@ import {
 } from "./catalogo-base.js?v=1.2.4";
 const $ = (s) => document.querySelector(s),
   telas = document.querySelectorAll(".tela"),
-  VERSAO_APP = "V2.3.5",
-  PIX = "336de360-6e3d-4347-9762-a3f397a084be",
+  VERSAO_APP = "V2.3.6",
+  PIX = "c9cb7e85-240b-46e5-b500-327844209247",
   fmt = (c) =>
     new Intl.NumberFormat("pt-BR", {
       style: "currency",
